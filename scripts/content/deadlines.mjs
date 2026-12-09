@@ -97,6 +97,13 @@ const validateDeadline = (deadline, venueId, index) => {
         `${prefix}.source_parser.match is not a valid regular expression.`,
       );
     }
+
+    if (
+      deadline.source_parser.url !== undefined &&
+      !/^https:\/\//.test(String(deadline.source_parser.url))
+    ) {
+      throw new Error(`${prefix}.source_parser.url must be an https URL.`);
+    }
   }
 };
 
@@ -311,7 +318,10 @@ const toDeadlineAt = (dateText, timezone) => {
     : null;
 };
 
-const extractMilestones = (venue, text) => {
+// `pageTexts` maps a page URL to its text. A milestone is read from its own
+// `source_parser.url` when it has one (e.g. ARR dates shared by several *ACL
+// venues), otherwise from the venue's CFP page.
+const extractMilestones = (venue, pageTexts) => {
   const extracted = {};
   const errors = [];
 
@@ -320,6 +330,8 @@ const extractMilestones = (venue, text) => {
       return;
     }
 
+    const text =
+      pageTexts[milestone.source_parser.url ?? venue.cfp_url] ?? "";
     const matched = new RegExp(milestone.source_parser.match, "i").exec(text);
     // Rebuttal periods are published as ranges ("September 29-October 13, 2026")
     // whose start day and year live in separate capture groups. `compose`
@@ -346,6 +358,31 @@ const extractMilestones = (venue, text) => {
   return { extracted, errors };
 };
 
+// Pages read by several venues (such as the ARR dates page) are fetched once
+// per run. A page that cannot be read yields empty text, so its milestones
+// report "could not be extracted" instead of failing the whole venue.
+const sharedPageTexts = new Map();
+const fetchSharedPageText = (url) => {
+  if (!sharedPageTexts.has(url)) {
+    sharedPageTexts.set(
+      url,
+      fetch(url, {
+        headers: {
+          "user-agent":
+            "MMAI-Lab-Deadline-Monitor/1.0 (+https://mmai-laboratory.github.io)",
+          accept: "text/html,application/xhtml+xml",
+        },
+        redirect: "follow",
+        signal: AbortSignal.timeout(SOURCE_TIMEOUT_MS),
+      })
+        .then((response) => (response.ok ? response.text() : ""))
+        .then(normalizePageText)
+        .catch(() => ""),
+    );
+  }
+  return sharedPageTexts.get(url);
+};
+
 const checkOfficialSource = async (venue) => {
   const checkedAt = new Date().toISOString();
   const controller = new AbortController();
@@ -366,7 +403,18 @@ const checkOfficialSource = async (venue) => {
     const evidence = venue.source_evidence?.trim();
     const evidenceFound =
       !evidence || text.toLowerCase().includes(evidence.toLowerCase());
-    const { extracted, errors } = extractMilestones(venue, text);
+    const pageTexts = { [venue.cfp_url]: text };
+    const extraUrls = [
+      ...new Set(
+        (venue.milestones ?? [])
+          .map((milestone) => milestone.source_parser?.url)
+          .filter((url) => url && url !== venue.cfp_url),
+      ),
+    ];
+    for (const url of extraUrls) {
+      pageTexts[url] = await fetchSharedPageText(url);
+    }
+    const { extracted, errors } = extractMilestones(venue, pageTexts);
     const hasExtractionFailure = errors.length > 0;
     // A venue with no parsers has nothing to verify, so reporting "matched"
     // would falsely imply its schedule was confirmed against the source.

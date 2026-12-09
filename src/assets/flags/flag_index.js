@@ -1,6 +1,7 @@
 // SVG flags (flag-icons 4x3) — bundled per-country so they render on every
 // OS, including Windows where regional-indicator emoji have no glyphs.
 import FLAG_AU from "./au.svg";
+import FLAG_BR from "./br.svg";
 import FLAG_CA from "./ca.svg";
 import FLAG_CN from "./cn.svg";
 import FLAG_FR from "./fr.svg";
@@ -19,6 +20,7 @@ import FLAG_VN from "./vn.svg";
 
 const FLAG_SVGS = {
     au: FLAG_AU,
+    br: FLAG_BR,
     ca: FLAG_CA,
     cn: FLAG_CN,
     fr: FLAG_FR,

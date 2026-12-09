@@ -346,6 +346,7 @@ export const buildMonthGrid = (year, monthIndex) => {
    a small closed set rather than a general geocoder. */
 const COUNTRY_CODES = {
   australia: "AU",
+  brazil: "BR",
   canada: "CA",
   china: "CN",
   france: "FR",

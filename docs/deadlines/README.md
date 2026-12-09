@@ -51,3 +51,5 @@ The deployment workflow runs the source check once each day at 02:17 UTC. The pu
 ## Adding a source parser
 
 Official CFP formats differ widely. The initial automation parses the stable WACV and ICLR formats and monitors the remaining official sources. When another venue's current CFP format is stable, add a `source_parser` to its milestone, validate its output against the source, and retain the previous verified date if the parser cannot prove a replacement value. This avoids silently publishing an incorrect deadline after a conference site redesign.
+
+A milestone's `source_parser` can also set `url` to read that date from another official page instead of the venue's CFP page. The *ACL venues (ACL, EMNLP, NAACL, EACL, AACL, COLING) read their ARR submission and commitment dates from the ARR dates page (`https://aclrollingreview.org/dates`), matched by the venue row such as `\bNAACL\s+2027`; update that row name when a venue moves to its next edition. Each such page is fetched once per refresh.

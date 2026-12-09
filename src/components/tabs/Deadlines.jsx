@@ -221,7 +221,7 @@ function DeadlineCard({
 
 function Deadlines() {
   const [selectedArea] = useState(ALL_AREAS);
-  const [searchQuery] = useState("");
+  const [searchQuery, setSearchQuery] = useState("");
   const [selectedMilestones, setSelectedMilestones] = useState({});
   // Resolved once on the client (null during prerender) purely to pick each
   // venue's default milestone and highlight today. The live countdown has its
@@ -291,7 +291,6 @@ function Deadlines() {
 
   return (
     <div data-reveal data-reveal-load-delay="60" className="deadlines">
-      {/* Browse venues — temporarily hidden.
       <section
         data-reveal
         className="deadlines__controls page-panel page-panel--compact page-panel--section-start page-controls"
@@ -317,7 +316,6 @@ function Deadlines() {
           />
         </div>
       </section>
-      */}
 
       <DeadlineCalendar
         venues={filteredVenues}
