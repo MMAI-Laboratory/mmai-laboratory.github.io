@@ -1194,15 +1194,18 @@
                 },
                 {
                     "id": "reviews",
-                    "label": "Reviews and meta-reviews released",
-                    "short_label": "Reviews",
+                    "label": "ARR meta-reviews released",
+                    "short_label": "Meta-review",
                     "kind": "review",
-                    "deadline_at": "2027-03-09T23:59:00-12:00",
+                    "deadline_at": "2027-03-09T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "verified",
                     "source_parser": {
+                        "url": "https://aclrollingreview.org/dates",
+                        "match": "\\bJanuary\\s+2027\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
+                        "compose": "$1 $2, 2027",
                         "timezone": "AoE",
-                        "match": "meta-reviews available\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4})"
+                        "time": "00:00"
                     }
                 },
                 {
@@ -1270,15 +1273,18 @@
                 },
                 {
                     "id": "reviews",
-                    "label": "Meta review released",
-                    "short_label": "Reviews",
+                    "label": "ARR meta-reviews released",
+                    "short_label": "Meta-review",
                     "kind": "review",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "2026-07-30T00:00:00-12:00",
                     "timezone_label": "AoE",
-                    "status": "awaiting_cfp",
+                    "status": "verified",
                     "source_parser": {
-                        "match": "Meta review released\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4})",
-                        "timezone": "AoE"
+                        "url": "https://aclrollingreview.org/dates",
+                        "match": "\\bMay\\s+2026\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
+                        "compose": "$1 $2, 2026",
+                        "timezone": "AoE",
+                        "time": "00:00"
                     }
                 },
                 {
@@ -1389,6 +1395,22 @@
                         "match": "\\bNAACL\\s+2027\\s*[A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4}\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4})",
                         "timezone": "AoE"
                     }
+                },
+                {
+                    "id": "reviews",
+                    "label": "ARR meta-reviews released",
+                    "short_label": "Meta-review",
+                    "kind": "review",
+                    "deadline_at": "2026-12-17T00:00:00-12:00",
+                    "timezone_label": "AoE",
+                    "status": "verified",
+                    "source_parser": {
+                        "url": "https://aclrollingreview.org/dates",
+                        "match": "\\bOctober\\s+2026\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
+                        "compose": "$1 $2, 2026",
+                        "timezone": "AoE",
+                        "time": "00:00"
+                    }
                 }
             ]
         },
@@ -1428,15 +1450,18 @@
                 },
                 {
                     "id": "reviews",
-                    "label": "Meta review released",
-                    "short_label": "Reviews",
+                    "label": "ARR meta-reviews released",
+                    "short_label": "Meta-review",
                     "kind": "review",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "2026-10-08T00:00:00-12:00",
                     "timezone_label": "AoE",
-                    "status": "awaiting_cfp",
+                    "status": "verified",
                     "source_parser": {
-                        "match": "Meta review released\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4})",
-                        "timezone": "AoE"
+                        "url": "https://aclrollingreview.org/dates",
+                        "match": "\\bAugust\\s+2026\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
+                        "compose": "$1 $2, 2026",
+                        "timezone": "AoE",
+                        "time": "00:00"
                     }
                 },
                 {
@@ -1516,12 +1541,19 @@
                 },
                 {
                     "id": "reviews",
-                    "label": "Meta review released",
-                    "short_label": "Reviews",
+                    "label": "ARR meta-reviews released",
+                    "short_label": "Meta-review",
                     "kind": "review",
-                    "deadline_at": "2026-07-30T23:59:00-12:00",
+                    "deadline_at": "2026-07-30T00:00:00-12:00",
                     "timezone_label": "AoE",
-                    "status": "closed"
+                    "status": "verified",
+                    "source_parser": {
+                        "url": "https://aclrollingreview.org/dates",
+                        "match": "\\bMay\\s+2026\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
+                        "compose": "$1 $2, 2026",
+                        "timezone": "AoE",
+                        "time": "00:00"
+                    }
                 },
                 {
                     "id": "notification",
@@ -1623,6 +1655,22 @@
                         "url": "https://aclrollingreview.org/dates",
                         "match": "\\bCOLING\\s+2027\\s*[A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4}\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4})",
                         "timezone": "AoE"
+                    }
+                },
+                {
+                    "id": "reviews",
+                    "label": "ARR meta-reviews released",
+                    "short_label": "Meta-review",
+                    "kind": "review",
+                    "deadline_at": "2026-12-17T00:00:00-12:00",
+                    "timezone_label": "AoE",
+                    "status": "verified",
+                    "source_parser": {
+                        "url": "https://aclrollingreview.org/dates",
+                        "match": "\\bOctober\\s+2026\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
+                        "compose": "$1 $2, 2026",
+                        "timezone": "AoE",
+                        "time": "00:00"
                     }
                 }
             ],

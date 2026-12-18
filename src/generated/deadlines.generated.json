@@ -103,10 +103,10 @@
       ],
       "source_evidence": "CVPR 2027",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.777Z",
+        "checked_at": "2026-12-18T00:58:27.591Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "a6d63b23c05331cb",
+        "content_fingerprint": "c63cce00f6ad9ffd",
         "extracted_milestones": {
           "registration": "2026-11-10T23:59:00-12:00",
           "paper": "2026-11-16T23:59:00-12:00",
@@ -137,7 +137,7 @@
       "milestones": [],
       "source_evidence": "ICCV 2027",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.804Z",
+        "checked_at": "2026-12-18T00:58:27.623Z",
         "state": "needs_review",
         "http_status": 200,
         "content_fingerprint": "5ac988f23d7bf586",
@@ -228,7 +228,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.805Z",
+        "checked_at": "2026-12-18T00:58:27.625Z",
         "state": "awaiting_cfp",
         "http_status": 200,
         "content_fingerprint": "b8fe01c5602718e2",
@@ -310,10 +310,10 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.805Z",
+        "checked_at": "2026-12-18T00:58:27.625Z",
         "state": "needs_review",
         "http_status": 200,
-        "content_fingerprint": "7e8d7905173e00d5",
+        "content_fingerprint": "ffe8929517c49a01",
         "extracted_milestones": {},
         "message": "Official source changed or no longer contains the configured evidence."
       }
@@ -383,7 +383,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.806Z",
+        "checked_at": "2026-12-18T00:58:27.626Z",
         "state": "unavailable",
         "http_status": null,
         "content_fingerprint": null,
@@ -490,10 +490,10 @@
       ],
       "source_evidence": "ACCV 2026",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.806Z",
+        "checked_at": "2026-12-18T00:58:27.626Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "db41129863c51795",
+        "content_fingerprint": "184f91fd3f830ea5",
         "extracted_milestones": {
           "registration": "2026-07-03T23:59:00-12:00",
           "paper": "2026-07-05T23:59:00-12:00",
@@ -571,10 +571,10 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.806Z",
+        "checked_at": "2026-12-18T00:58:27.626Z",
         "state": "needs_review",
         "http_status": 200,
-        "content_fingerprint": "0ce0a3730ba9826a",
+        "content_fingerprint": "c6e8eecfffed0ae7",
         "extracted_milestones": {},
         "message": "Official source needs review: Paper could not be extracted, Supplementary could not be extracted."
       }
@@ -653,10 +653,10 @@
       "source_evidence": "MICCAI",
       "source_checked_at": "2026-12-10T12:00:00+09:00",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.807Z",
+        "checked_at": "2026-12-18T00:58:27.627Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "097c7e563df6b6a9",
+        "content_fingerprint": "1a41ddf930eb2693",
         "extracted_milestones": {
           "intention": "2027-02-11T23:59:00-08:00",
           "paper": "2027-02-25T23:59:00-08:00",
@@ -740,10 +740,10 @@
       ],
       "source_evidence": "NeurIPS 2026",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.807Z",
+        "checked_at": "2026-12-18T00:58:27.627Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "419519260c40c069",
+        "content_fingerprint": "55a7dbd871ab8e36",
         "extracted_milestones": {
           "abstract": "2026-05-04T23:59:00-12:00",
           "paper": "2026-05-06T23:59:00-12:00",
@@ -827,7 +827,7 @@
       "source_evidence": "2027 Dates and Deadlines",
       "source_checked_at": "2026-12-10T12:00:00+09:00",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.808Z",
+        "checked_at": "2026-12-18T00:58:27.628Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "5ea834a764023a09",
@@ -908,7 +908,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.808Z",
+        "checked_at": "2026-12-18T00:58:27.628Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "86372eb656cae123",
@@ -1014,10 +1014,10 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.808Z",
+        "checked_at": "2026-12-18T00:58:27.629Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "58ec99efcf9fc977",
+        "content_fingerprint": "fdb968d7956882e4",
         "extracted_milestones": {
           "abstract": "2026-07-21T23:59:00-12:00",
           "paper": "2026-07-28T23:59:00-12:00",
@@ -1100,7 +1100,7 @@
       ],
       "source_evidence": "AISTATS 2027",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.809Z",
+        "checked_at": "2026-12-18T00:58:27.629Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "8de0905dbd86ad8c",
@@ -1191,7 +1191,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.809Z",
+        "checked_at": "2026-12-18T00:58:27.629Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "a7db1ac4aa2190b1",
@@ -1277,7 +1277,7 @@
       ],
       "source_evidence": "UAI",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.809Z",
+        "checked_at": "2026-12-18T00:58:27.630Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "8d174df270e92731",
@@ -1338,15 +1338,18 @@
         },
         {
           "id": "reviews",
-          "label": "Reviews and meta-reviews released",
-          "short_label": "Reviews",
+          "label": "ARR meta-reviews released",
+          "short_label": "Meta-review",
           "kind": "review",
-          "deadline_at": "2027-03-09T23:59:00-12:00",
+          "deadline_at": "2027-03-09T00:00:00-12:00",
           "timezone_label": "AoE",
           "status": "verified",
           "source_parser": {
+            "url": "https://aclrollingreview.org/dates",
+            "match": "\\bJanuary\\s+2027\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
+            "compose": "$1 $2, 2027",
             "timezone": "AoE",
-            "match": "meta-reviews available\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4})"
+            "time": "00:00"
           }
         },
         {
@@ -1380,14 +1383,14 @@
       "source_evidence": "ARR submission deadline",
       "source_checked_at": "2026-12-10T12:00:00+09:00",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.809Z",
+        "checked_at": "2026-12-18T00:58:27.630Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "da6bf4e4a194d87a",
+        "content_fingerprint": "6b3e7d2612036285",
         "extracted_milestones": {
           "arr-submission": "2027-01-04T23:59:00-12:00",
           "rebuttal": "2027-02-14T23:59:00-12:00",
-          "reviews": "2027-03-09T23:59:00-12:00",
+          "reviews": "2027-03-09T00:00:00-12:00",
           "commitment": "2027-03-15T23:59:00-12:00",
           "decision": "2027-05-07T23:59:00-12:00"
         },
@@ -1437,15 +1440,18 @@
         },
         {
           "id": "reviews",
-          "label": "Meta review released",
-          "short_label": "Reviews",
+          "label": "ARR meta-reviews released",
+          "short_label": "Meta-review",
           "kind": "review",
-          "deadline_at": "2026-07-30T23:59:00-12:00",
+          "deadline_at": "2026-07-30T00:00:00-12:00",
           "timezone_label": "AoE",
-          "status": "awaiting_cfp",
+          "status": "verified",
           "source_parser": {
-            "match": "Meta review released\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4})",
-            "timezone": "AoE"
+            "url": "https://aclrollingreview.org/dates",
+            "match": "\\bMay\\s+2026\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
+            "compose": "$1 $2, 2026",
+            "timezone": "AoE",
+            "time": "00:00"
           }
         },
         {
@@ -1478,13 +1484,13 @@
       ],
       "source_evidence": "EMNLP 2026",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.810Z",
+        "checked_at": "2026-12-18T00:58:27.630Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "e50634bd46b3febb",
         "extracted_milestones": {
           "arr-submission": "2026-05-25T23:59:00-12:00",
-          "reviews": "2026-07-30T23:59:00-12:00",
+          "reviews": "2026-07-30T00:00:00-12:00",
           "decision": "2026-08-20T23:59:00-12:00",
           "commitment": "2026-08-02T23:59:00-12:00"
         },
@@ -1535,6 +1541,22 @@
           "status": "awaiting_cfp"
         },
         {
+          "id": "reviews",
+          "label": "ARR meta-reviews released",
+          "short_label": "Meta-review",
+          "kind": "review",
+          "deadline_at": "2026-12-17T00:00:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "url": "https://aclrollingreview.org/dates",
+            "match": "\\bOctober\\s+2026\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
+            "compose": "$1 $2, 2026",
+            "timezone": "AoE",
+            "time": "00:00"
+          }
+        },
+        {
           "id": "commitment",
           "label": "NAACL commitment deadline",
           "short_label": "Commitment",
@@ -1563,14 +1585,15 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.810Z",
+        "checked_at": "2026-12-18T00:58:27.630Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "8837aef17cd2c473",
         "extracted_milestones": {
           "arr-submission": "2026-10-12T23:59:00-12:00",
           "decision": "2027-02-10T23:59:00-12:00",
-          "commitment": "2026-12-23T23:59:00-12:00"
+          "commitment": "2026-12-23T23:59:00-12:00",
+          "reviews": "2026-12-17T00:00:00-12:00"
         },
         "message": "Official source matched the configured evidence."
       }
@@ -1620,15 +1643,18 @@
         },
         {
           "id": "reviews",
-          "label": "Meta review released",
-          "short_label": "Reviews",
+          "label": "ARR meta-reviews released",
+          "short_label": "Meta-review",
           "kind": "review",
-          "deadline_at": "2026-10-08T23:59:00-12:00",
+          "deadline_at": "2026-10-08T00:00:00-12:00",
           "timezone_label": "AoE",
-          "status": "awaiting_cfp",
+          "status": "verified",
           "source_parser": {
-            "match": "Meta review released\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4})",
-            "timezone": "AoE"
+            "url": "https://aclrollingreview.org/dates",
+            "match": "\\bAugust\\s+2026\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
+            "compose": "$1 $2, 2026",
+            "timezone": "AoE",
+            "time": "00:00"
           }
         },
         {
@@ -1656,13 +1682,13 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.810Z",
+        "checked_at": "2026-12-18T00:58:27.631Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "ce330557ca2df90e",
         "extracted_milestones": {
           "arr-submission": "2026-08-03T23:59:00-12:00",
-          "reviews": "2026-10-08T23:59:00-12:00",
+          "reviews": "2026-10-08T00:00:00-12:00",
           "commitment": "2026-10-11T23:59:00-12:00"
         },
         "message": "Official source matched the configured evidence."
@@ -1711,12 +1737,19 @@
         },
         {
           "id": "reviews",
-          "label": "Meta review released",
-          "short_label": "Reviews",
+          "label": "ARR meta-reviews released",
+          "short_label": "Meta-review",
           "kind": "review",
-          "deadline_at": "2026-07-30T23:59:00-12:00",
+          "deadline_at": "2026-07-30T00:00:00-12:00",
           "timezone_label": "AoE",
-          "status": "closed"
+          "status": "verified",
+          "source_parser": {
+            "url": "https://aclrollingreview.org/dates",
+            "match": "\\bMay\\s+2026\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
+            "compose": "$1 $2, 2026",
+            "timezone": "AoE",
+            "time": "00:00"
+          }
         },
         {
           "id": "commitment",
@@ -1752,12 +1785,13 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.810Z",
+        "checked_at": "2026-12-18T00:58:27.631Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "5fae45e100ebf3d1",
         "extracted_milestones": {
           "arr-submission": "2026-05-25T23:59:00-12:00",
+          "reviews": "2026-07-30T00:00:00-12:00",
           "commitment": "2026-08-02T23:59:00-12:00"
         },
         "message": "Official source matched the configured evidence."
@@ -1805,6 +1839,22 @@
           "status": "awaiting_cfp"
         },
         {
+          "id": "reviews",
+          "label": "ARR meta-reviews released",
+          "short_label": "Meta-review",
+          "kind": "review",
+          "deadline_at": "2026-12-17T00:00:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "url": "https://aclrollingreview.org/dates",
+            "match": "\\bOctober\\s+2026\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
+            "compose": "$1 $2, 2026",
+            "timezone": "AoE",
+            "time": "00:00"
+          }
+        },
+        {
           "id": "commitment",
           "label": "COLING commitment deadline",
           "short_label": "Commitment",
@@ -1834,14 +1884,15 @@
       ],
       "source_evidence": "COLING 2027",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.811Z",
+        "checked_at": "2026-12-18T00:58:27.631Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "b22eabd98214cd2d",
+        "content_fingerprint": "34059b34bbabeb74",
         "extracted_milestones": {
           "arr-submission": "2026-10-12T23:59:00-12:00",
           "decision": "2027-02-10T23:59:00-12:00",
-          "commitment": "2026-12-23T23:59:00-12:00"
+          "commitment": "2026-12-23T23:59:00-12:00",
+          "reviews": "2026-12-17T00:00:00-12:00"
         },
         "message": "Official source matched the configured evidence."
       }
@@ -1893,10 +1944,10 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.811Z",
+        "checked_at": "2026-12-18T00:58:27.631Z",
         "state": "awaiting_cfp",
         "http_status": 200,
-        "content_fingerprint": "95348c1e4d2eb4e5",
+        "content_fingerprint": "61fee5cbd9823289",
         "extracted_milestones": {},
         "message": "No parser configured yet: the official CFP for the next round is not published."
       }
@@ -1945,7 +1996,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.811Z",
+        "checked_at": "2026-12-18T00:58:27.632Z",
         "state": "needs_review",
         "http_status": 200,
         "content_fingerprint": "fd3c28fbe059ba05",
@@ -1987,10 +2038,10 @@
       ],
       "source_evidence": "IROS",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.811Z",
+        "checked_at": "2026-12-18T00:58:27.632Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "7ec9eb6017b4aeb2",
+        "content_fingerprint": "f52ac972c48cb19f",
         "extracted_milestones": {
           "paper": "2027-03-01T23:59:00-08:00"
         },
@@ -2096,10 +2147,10 @@
       ],
       "source_evidence": "2027",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.812Z",
+        "checked_at": "2026-12-18T00:58:27.632Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "c281b98ff74bd56c",
+        "content_fingerprint": "1f11076bdb45f917",
         "extracted_milestones": {
           "abstract": "2026-12-04T23:59:00-12:00",
           "rebuttal": "2027-02-05T23:59:00-12:00",
@@ -2177,7 +2228,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.812Z",
+        "checked_at": "2026-12-18T00:58:27.632Z",
         "state": "awaiting_cfp",
         "http_status": 200,
         "content_fingerprint": "b29e7d2cb24c417f",
@@ -2232,10 +2283,10 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.812Z",
+        "checked_at": "2026-12-18T00:58:27.633Z",
         "state": "awaiting_cfp",
         "http_status": 200,
-        "content_fingerprint": "9319251b150595e8",
+        "content_fingerprint": "cb5d43c3ceccbf37",
         "extracted_milestones": {},
         "message": "No parser configured yet: the official CFP for the next round is not published."
       }
@@ -2314,10 +2365,10 @@
       ],
       "source_evidence": "KDD 2027",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.812Z",
+        "checked_at": "2026-12-18T00:58:27.633Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "fe4d926d171e6560",
+        "content_fingerprint": "3decc4486e2c5b11",
         "extracted_milestones": {
           "abstract": "2027-01-18T23:59:00-12:00",
           "paper": "2027-01-25T23:59:00-12:00",
@@ -2387,7 +2438,7 @@
       ],
       "source_evidence": "PAKDD 2027",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.812Z",
+        "checked_at": "2026-12-18T00:58:27.634Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "c209effe8c929263",
@@ -2488,10 +2539,10 @@
       "source_evidence": "Main Track: Abstract Deadline",
       "source_checked_at": "2026-12-10T12:00:00+09:00",
       "source_check": {
-        "checked_at": "2026-12-09T20:42:18.813Z",
+        "checked_at": "2026-12-18T00:58:27.634Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "e02dd876138aee9b",
+        "content_fingerprint": "d61221a5f0766134",
         "extracted_milestones": {
           "abstract": "2026-10-01T23:59:00-12:00",
           "paper": "2026-10-08T23:59:00-12:00",

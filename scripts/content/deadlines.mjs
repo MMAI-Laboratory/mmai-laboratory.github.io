@@ -99,6 +99,13 @@ const validateDeadline = (deadline, venueId, index) => {
     }
 
     if (
+      deadline.source_parser.time !== undefined &&
+      !/^([01]\d|2[0-3]):[0-5]\d$/.test(String(deadline.source_parser.time))
+    ) {
+      throw new Error(`${prefix}.source_parser.time must be HH:MM.`);
+    }
+
+    if (
       deadline.source_parser.url !== undefined &&
       !/^https:\/\//.test(String(deadline.source_parser.url))
     ) {
@@ -278,7 +285,9 @@ const getTimezoneOffset = (date, timezone) => {
   return `${sign}${hours}:${minutes}`;
 };
 
-const toDeadlineAt = (dateText, timezone) => {
+// `time` is the local time of day the date refers to: deadlines close at
+// 23:59, while release dates (e.g. ARR meta-reviews) open at 00:00.
+const toDeadlineAt = (dateText, timezone, time = "23:59") => {
   // Tolerate ordinal suffixes ("February 25th, 2026") alongside the plain
   // "Feb 25 '26" / "February 25, 2026" forms used by other venues.
   const cleaned = dateText.trim().replace(/(\d{1,2})(?:st|nd|rd|th)\b/i, "$1");
@@ -311,10 +320,10 @@ const toDeadlineAt = (dateText, timezone) => {
     return null;
   }
 
-  const date = new Date(`${year}-${month}-${day}T23:59:00Z`);
+  const date = new Date(`${year}-${month}-${day}T${time}:00Z`);
   const timezoneOffset = getTimezoneOffset(date, timezone);
   return timezoneOffset
-    ? `${year}-${month}-${day}T23:59:00${timezoneOffset}`
+    ? `${year}-${month}-${day}T${time}:00${timezoneOffset}`
     : null;
 };
 
@@ -345,7 +354,11 @@ const extractMilestones = (venue, pageTexts) => {
           )
         : (matched[1] ?? "")
       : "";
-    const deadlineAt = toDeadlineAt(dateText, milestone.source_parser.timezone);
+    const deadlineAt = toDeadlineAt(
+      dateText,
+      milestone.source_parser.timezone,
+      milestone.source_parser.time,
+    );
 
     if (!deadlineAt) {
       errors.push(`${milestone.short_label} could not be extracted`);
