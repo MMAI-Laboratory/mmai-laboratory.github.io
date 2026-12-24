@@ -89,24 +89,30 @@
   font-size: var(--section-copy-size);
 }
 
+/* The event on the left, its deadlines on the right. */
 .deadlines__venue {
   display: grid;
-  gap: var(--row-gap);
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  align-items: center;
+  gap: var(--space-2) var(--space-6, 1.5rem);
+  padding-block: var(--space-3);
   /* Clears the fixed nav when scrolled to from a calendar entry. */
   scroll-margin-top: 5.5rem;
 }
 
-.deadlines__venue-head {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: var(--row-gap);
+.deadlines__venue-info,
+.deadlines__venue-schedule {
+  min-width: 0;
+  display: grid;
+  gap: var(--space-2);
 }
 
 .deadlines__venue-identity {
   min-width: 0;
-  display: grid;
-  gap: var(--space-1);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-0p5) var(--space-2);
 }
 
 .deadlines__venue-identity h2 {
@@ -114,6 +120,7 @@
 }
 
 .deadlines__venue-identity > p {
+  flex-basis: 100%;
   margin: 0;
   color: var(--text-muted);
   font-size: var(--type-support-size);
@@ -156,33 +163,19 @@
   color: var(--text-secondary);
 }
 
-.deadlines__official-link {
-  --btn-ink: var(--tab-deadlines-accent);
-
-  flex: 0 0 auto;
-}
-
 .deadlines__event {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
-  /* A multi-site location wraps onto extra lines, so the columns hang from
-     their labels instead of bottoming out against the tallest one. */
-  align-items: start;
-  gap: var(--row-gap);
+  gap: var(--space-0p5);
   margin: 0;
-  padding: var(--space-3) 0;
+  padding-top: var(--space-2);
   border-top: 1px solid var(--tab-deadlines-border);
-  border-bottom: 1px solid var(--tab-deadlines-border);
 }
 
 .deadlines__event-item {
   min-width: 0;
   display: grid;
-  gap: var(--space-0p5);
-}
-
-.deadlines__event-item--source {
-  width: fit-content;
+  grid-template-columns: 5.25rem minmax(0, 1fr);
+  align-items: baseline;
 }
 
 .deadlines__event dt {
@@ -209,8 +202,7 @@
 
 .deadlines__schedule {
   display: grid;
-  gap: var(--space-3);
-  padding-top: var(--space-3);
+  gap: var(--space-2);
 }
 
 .deadlines__milestone-tabs {
@@ -231,7 +223,7 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--row-gap);
-  padding: var(--row-pad-y) var(--row-pad-x);
+  padding: var(--space-2) var(--row-pad-x);
   border: 1px solid var(--tab-deadlines-border);
   border-radius: var(--radius-md);
   background: linear-gradient(
@@ -298,12 +290,25 @@
 .deadlines__source-meta {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: var(--space-1);
 }
 
-.deadlines__source-meta span + span::before {
+.deadlines__source-meta span + span:not(.deadlines__links)::before {
   content: "·";
   margin-right: var(--space-1);
+}
+
+.deadlines__links {
+  display: flex;
+  gap: var(--space-3);
+  margin-left: auto;
+}
+
+.deadlines__links .deadlines__event-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
 }
 
 @media (max-width: 52rem) {
@@ -312,19 +317,19 @@
     --btn-height-local: var(--target-min);
   }
 
-  .deadlines__venue-head,
+  .deadlines__venue {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+
+  /* The links keep a full touch height; the card needs no extra room below them. */
+  .deadlines__source-meta {
+    margin-bottom: calc(var(--space-2) * -1);
+  }
+
   .deadlines__milestone-detail {
-    flex-direction: column;
-  }
-
-  .deadlines__event {
-    grid-template-columns: 1fr;
-    align-items: start;
-    gap: var(--space-2);
-  }
-
-  .deadlines__official-link {
-    align-self: flex-start;
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--row-gap);
   }
 
   .deadlines__countdown {

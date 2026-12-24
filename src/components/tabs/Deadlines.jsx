@@ -73,8 +73,9 @@ function DeadlineCard({
       data-reveal
       className="deadlines__venue page-panel page-panel--compact"
     >
-      <div className="deadlines__venue-head">
+      <div className="deadlines__venue-info">
         <div className="deadlines__venue-identity">
+          <h2>{venue.name}</h2>
           <div className="deadlines__badges">
             {venue.areas.map((area) => {
               const areaMeta = DEADLINE_AREAS.find((item) => item.key === area);
@@ -93,127 +94,130 @@ function DeadlineCard({
               {statusMeta.label}
             </span>
           </div>
-          <h2>{venue.name}</h2>
           <p>{venue.full_name}</p>
         </div>
-        <a
-          className="deadlines__official-link btn btn--secondary btn--sm interactive-button"
-          href={venue.cfp_url}
-          target="_blank"
-          rel="noreferrer"
-        >
-          Official CFP <span aria-hidden="true">↗</span>
-        </a>
+
+        {event ? (
+          <dl
+            className="deadlines__event"
+            aria-label={`${venue.name} event details`}
+          >
+            <div className="deadlines__event-item">
+              <dt>Dates</dt>
+              <dd>{event.dates}</dd>
+            </div>
+            <div className="deadlines__event-item">
+              <dt>Location</dt>
+              <dd className="deadlines__location">
+                {getLocationSegments(event.location).map(
+                  (segment, index, segments) => (
+                    <span
+                      key={segment.text}
+                      className="deadlines__location-site"
+                    >
+                      {getFlagSvg(segment.code) ? (
+                        <img
+                          className="deadlines__flag"
+                          src={getFlagSvg(segment.code)}
+                          alt={segment.country}
+                        />
+                      ) : null}
+                      {index < segments.length - 1
+                        ? `${segment.text};`
+                        : segment.text}
+                    </span>
+                  ),
+                )}
+              </dd>
+            </div>
+            <div className="deadlines__event-item">
+              <dt>Venue</dt>
+              <dd>{event.venue}</dd>
+            </div>
+          </dl>
+        ) : null}
       </div>
 
-      {event ? (
-        <dl
-          className="deadlines__event"
-          aria-label={`${venue.name} event details`}
-        >
-          <div className="deadlines__event-item">
-            <dt>Event dates</dt>
-            <dd>{event.dates}</dd>
+      <div className="deadlines__venue-schedule">
+        {venue.milestones.length > 0 && selectedMilestone ? (
+          <div className="deadlines__schedule">
+            <div
+              className="deadlines__milestone-tabs"
+              role="group"
+              aria-label={`${venue.name} deadline stages`}
+            >
+              {venue.milestones.map((milestone) => {
+                const isSelected = milestone.id === selectedMilestone.id;
+                return (
+                  <button
+                    key={milestone.id}
+                    type="button"
+                    className={`deadlines__milestone-btn btn btn--secondary btn--sm interactive-button ${isSelected ? "is-active" : ""}`}
+                    aria-pressed={isSelected}
+                    onClick={() => onSelectMilestone(venue.id, milestone.id)}
+                  >
+                    {milestone.short_label}
+                  </button>
+                );
+              })}
+            </div>
+            <div className="deadlines__milestone-detail" aria-live="polite">
+              <div>
+                <p className="deadlines__milestone-label">
+                  {selectedMilestone.label}
+                </p>
+                <p className="deadlines__date">
+                  {formatDeadlineInDisplayTimezone(
+                    selectedMilestone.deadline_at,
+                    timeZone,
+                  )}
+                </p>
+                <p className="deadlines__timezone-note">
+                  Official deadline timezone: {selectedMilestone.timezone_label}
+                </p>
+              </div>
+              <DeadlineCountdown deadlineAt={selectedMilestone.deadline_at} />
+            </div>
           </div>
-          <div className="deadlines__event-item">
-            <dt>Location</dt>
-            <dd className="deadlines__location">
-              {getLocationSegments(event.location).map(
-                (segment, index, segments) => (
-                  <span key={segment.text} className="deadlines__location-site">
-                    {getFlagSvg(segment.code) ? (
-                      <img
-                        className="deadlines__flag"
-                        src={getFlagSvg(segment.code)}
-                        alt={segment.country}
-                      />
-                    ) : null}
-                    {index < segments.length - 1
-                      ? `${segment.text};`
-                      : segment.text}
-                  </span>
-                ),
-              )}
-            </dd>
+        ) : (
+          <div className="deadlines__empty-schedule">
+            <p>
+              Track-specific deadlines have not been published in the current
+              official CFP.
+            </p>
           </div>
-          <div className="deadlines__event-item">
-            <dt>Venue</dt>
-            <dd>{event.venue}</dd>
-          </div>
-          <div className="deadlines__event-item deadlines__event-item--source">
-            <dt>Source</dt>
-            <dd>
+        )}
+
+        <div className="deadlines__source-meta">
+          <span>
+            {venue.source_checked_at
+              ? `Verified ${formatSourceCheckedAt(venue.source_checked_at, timeZone)}`
+              : "Official CFP will be monitored when the current cycle opens."}
+          </span>
+          {sourceCheck && sourceCheck.state !== "matched" ? (
+            <span>{sourceCheck.message}</span>
+          ) : null}
+          <span className="deadlines__links">
+            <a
+              className="deadlines__event-link"
+              href={venue.cfp_url}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Official CFP <span aria-hidden="true">↗</span>
+            </a>
+            {event ? (
               <a
                 className="deadlines__event-link"
                 href={event.source_url}
                 target="_blank"
                 rel="noreferrer"
               >
-                Official event info <span aria-hidden="true">↗</span>
+                Event info <span aria-hidden="true">↗</span>
               </a>
-            </dd>
-          </div>
-        </dl>
-      ) : null}
-
-      {venue.milestones.length > 0 && selectedMilestone ? (
-        <div className="deadlines__schedule">
-          <div
-            className="deadlines__milestone-tabs"
-            role="group"
-            aria-label={`${venue.name} deadline stages`}
-          >
-            {venue.milestones.map((milestone) => {
-              const isSelected = milestone.id === selectedMilestone.id;
-              return (
-                <button
-                  key={milestone.id}
-                  type="button"
-                  className={`deadlines__milestone-btn btn btn--secondary btn--sm interactive-button ${isSelected ? "is-active" : ""}`}
-                  aria-pressed={isSelected}
-                  onClick={() => onSelectMilestone(venue.id, milestone.id)}
-                >
-                  {milestone.short_label}
-                </button>
-              );
-            })}
-          </div>
-          <div className="deadlines__milestone-detail" aria-live="polite">
-            <div>
-              <p className="deadlines__milestone-label">
-                {selectedMilestone.label}
-              </p>
-              <p className="deadlines__date">
-                {formatDeadlineInDisplayTimezone(
-                  selectedMilestone.deadline_at,
-                  timeZone,
-                )}
-              </p>
-              <p className="deadlines__timezone-note">
-                Official deadline timezone: {selectedMilestone.timezone_label}
-              </p>
-            </div>
-            <DeadlineCountdown deadlineAt={selectedMilestone.deadline_at} />
-          </div>
+            ) : null}
+          </span>
         </div>
-      ) : (
-        <div className="deadlines__empty-schedule">
-          <p>
-            Track-specific deadlines have not been published in the current
-            official CFP.
-          </p>
-        </div>
-      )}
-
-      <div className="deadlines__source-meta">
-        <span>
-          {venue.source_checked_at
-            ? `Verified ${formatSourceCheckedAt(venue.source_checked_at, timeZone)}`
-            : "Official CFP will be monitored when the current cycle opens."}
-        </span>
-        {sourceCheck && sourceCheck.state !== "matched" ? (
-          <span>{sourceCheck.message}</span>
-        ) : null}
       </div>
     </article>
   );
@@ -317,11 +321,7 @@ function Deadlines() {
         </div>
       </section>
 
-      <DeadlineCalendar
-        venues={filteredVenues}
-        now={now}
-        timeZone={timeZone}
-      />
+      <DeadlineCalendar venues={filteredVenues} now={now} timeZone={timeZone} />
 
       <section
         className="deadlines__list"
