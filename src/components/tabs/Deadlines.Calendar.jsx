@@ -29,6 +29,7 @@ const SELECTED_DAY_FORMATTER = new Intl.DateTimeFormat("en-US", {
 });
 
 const KIND_LABELS = {
+    open: "Submission opens",
     abstract: "Abstract",
     paper: "Paper",
     supplementary: "Supplementary",

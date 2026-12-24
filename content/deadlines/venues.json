@@ -76,15 +76,16 @@
                 },
                 {
                     "id": "reviews",
-                    "label": "Reviews released",
+                    "label": "Reviews released / rebuttal begins",
                     "short_label": "Reviews",
                     "kind": "review",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "1970-01-01T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "awaiting_cfp",
                     "source_parser": {
                         "match": "Reviews Released\\s*([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})",
-                        "timezone": "AoE"
+                        "timezone": "AoE",
+                        "time": "00:00"
                     }
                 },
                 {
@@ -112,7 +113,7 @@
             ],
             "official_url": "https://iccv.thecvf.com/",
             "cfp_url": "https://iccv.thecvf.com/Conferences/2027/Dates",
-            "status": "awaiting_cfp",
+            "status": "verified",
             "event": {
                 "dates": "October 2-8, 2027",
                 "location": "Hong Kong",
@@ -122,33 +123,74 @@
             },
             "milestones": [
                 {
+                    "id": "registration",
+                    "label": "Paper registration",
+                    "short_label": "Registration",
+                    "kind": "registration",
+                    "deadline_at": "2027-03-04T23:59:00-12:00",
+                    "timezone_label": "AoE",
+                    "status": "verified",
+                    "source_parser": {
+                        "timezone": "AoE",
+                        "match": "Paper Enrollment Deadline\\s*([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})"
+                    }
+                },
+                {
                     "id": "paper",
                     "label": "Paper submission",
                     "short_label": "Paper",
                     "kind": "paper",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "2027-03-11T23:59:00-12:00",
                     "timezone_label": "AoE",
-                    "status": "awaiting_cfp",
+                    "status": "verified",
                     "source_parser": {
-                        "match": "Submission and Supplementary Materials Deadline.{0,80}?([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})",
-                        "timezone": "AoE"
+                        "timezone": "AoE",
+                        "match": "Paper Enrollment Deadline.{0,80}?Submission Deadline\\s*([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})"
+                    }
+                },
+                {
+                    "id": "reviews",
+                    "label": "Reviews released / rebuttal begins",
+                    "short_label": "Reviews",
+                    "kind": "review",
+                    "deadline_at": "2027-05-05T00:00:00-12:00",
+                    "timezone_label": "AoE",
+                    "status": "verified",
+                    "source_parser": {
+                        "timezone": "AoE",
+                        "match": "Reviews Released\\s*([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})",
+                        "time": "00:00"
                     }
                 },
                 {
                     "id": "decision",
-                    "label": "Paper decisions",
+                    "label": "Final decisions",
                     "short_label": "Decision",
                     "kind": "decision",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "2027-06-09T23:59:00-12:00",
                     "timezone_label": "AoE",
-                    "status": "awaiting_cfp",
+                    "status": "verified",
                     "source_parser": {
-                        "match": "Main Conference Paper Decisions.{0,80}?([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})",
-                        "timezone": "AoE"
+                        "timezone": "AoE",
+                        "match": "Final Decisions\\s*([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})"
+                    }
+                },
+                {
+                    "id": "camera-ready",
+                    "label": "Camera-ready deadline",
+                    "short_label": "Camera-ready",
+                    "kind": "camera_ready",
+                    "deadline_at": "2027-07-09T23:59:00-12:00",
+                    "timezone_label": "AoE",
+                    "status": "verified",
+                    "source_parser": {
+                        "timezone": "AoE",
+                        "match": "Camera-Ready Deadline\\s*([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})"
                     }
                 }
             ],
-            "source_evidence": "ICCV 2027"
+            "source_evidence": "Main Conference Paper Submission",
+            "source_checked_at": "2026-12-24T12:00:00+09:00"
         },
         {
             "id": "eccv",
@@ -200,7 +242,7 @@
                     "label": "Reviews released",
                     "short_label": "Reviews",
                     "kind": "review",
-                    "deadline_at": "2026-05-02T23:59:00-12:00",
+                    "deadline_at": "2026-05-02T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "closed"
                 },
@@ -314,63 +356,19 @@
             "areas": [
                 "computer-vision"
             ],
-            "official_url": "https://bmvc2026.org/",
-            "cfp_url": "https://bmvc2026.org/",
+            "official_url": "https://www.bmva.org/bmvc",
+            "cfp_url": "https://bmvc2027.bmva.org/dates/",
             "status": "awaiting_cfp",
             "event": {
-                "dates": "November 23-26, 2026",
-                "location": "Lancaster, United Kingdom",
+                "dates": "September 13-16, 2027",
+                "location": "Bath, United Kingdom",
                 "venue": "Venue TBA",
-                "source_url": "https://www.bmva.org/bmvc",
+                "source_url": "https://bmvc2027.bmva.org/",
                 "status": "official"
             },
-            "milestones": [
-                {
-                    "id": "abstract",
-                    "label": "Abstract submission",
-                    "short_label": "Abstract",
-                    "kind": "abstract",
-                    "deadline_at": "2026-05-22T23:59:00-12:00",
-                    "timezone_label": "AoE",
-                    "status": "closed"
-                },
-                {
-                    "id": "paper",
-                    "label": "Paper & supplementary submission",
-                    "short_label": "Paper",
-                    "kind": "paper",
-                    "deadline_at": "2026-05-29T23:59:00-12:00",
-                    "timezone_label": "AoE",
-                    "status": "closed"
-                },
-                {
-                    "id": "rebuttal",
-                    "label": "Rebuttal period",
-                    "short_label": "Rebuttal",
-                    "kind": "review",
-                    "deadline_at": "2026-07-03T23:59:00-12:00",
-                    "timezone_label": "AoE",
-                    "status": "closed"
-                },
-                {
-                    "id": "notification",
-                    "label": "Author notification",
-                    "short_label": "Notification",
-                    "kind": "notification",
-                    "deadline_at": "2026-08-07T23:59:00-12:00",
-                    "timezone_label": "AoE",
-                    "status": "closed"
-                },
-                {
-                    "id": "camera-ready",
-                    "label": "Camera-ready",
-                    "short_label": "Camera-ready",
-                    "kind": "paper",
-                    "deadline_at": "2026-08-28T23:59:00-12:00",
-                    "timezone_label": "AoE",
-                    "status": "closed"
-                }
-            ]
+            "milestones": [],
+            "source_checked_at": "2026-12-24T09:47:01.833Z",
+            "source_evidence": "2027"
         },
         {
             "id": "accv",
@@ -434,12 +432,13 @@
                     "label": "Reviews released",
                     "short_label": "Reviews",
                     "kind": "review",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "1970-01-01T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "awaiting_cfp",
                     "source_parser": {
                         "match": "Reviews are released to authors\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4})",
-                        "timezone": "AoE"
+                        "timezone": "AoE",
+                        "time": "00:00"
                     }
                 },
                 {
@@ -556,9 +555,9 @@
             },
             "milestones": [
                 {
-                    "id": "intention",
-                    "label": "Intention to submit",
-                    "short_label": "Intention",
+                    "id": "abstract",
+                    "label": "Abstract submission",
+                    "short_label": "Abstract",
                     "kind": "abstract",
                     "deadline_at": "2027-02-11T23:59:00-08:00",
                     "timezone_label": "PT",
@@ -661,12 +660,13 @@
                     "label": "Reviews released",
                     "short_label": "Reviews",
                     "kind": "review",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "1970-01-01T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "awaiting_cfp",
                     "source_parser": {
                         "match": "Reviews Released to Authors\\s*([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})",
-                        "timezone": "AoE"
+                        "timezone": "AoE",
+                        "time": "00:00"
                     }
                 },
                 {
@@ -703,6 +703,20 @@
                 "status": "official"
             },
             "milestones": [
+                {
+                    "id": "submission-open",
+                    "label": "Paper submission opens",
+                    "short_label": "Submission opens",
+                    "kind": "open",
+                    "deadline_at": "2027-01-08T00:00:00-12:00",
+                    "timezone_label": "AoE",
+                    "status": "verified",
+                    "source_parser": {
+                        "match": "Submission\\s+Opens\\s+for\\s+Main\\s+Conference\\s*[:|]?\\s*(?:[A-Z][a-z]+day,?\\s*)?([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})",
+                        "timezone": "AoE",
+                        "time": "00:00"
+                    }
+                },
                 {
                     "id": "abstract",
                     "label": "Abstract submission",
@@ -757,7 +771,7 @@
                 }
             ],
             "source_evidence": "2027 Dates and Deadlines",
-            "source_checked_at": "2026-12-10T12:00:00+09:00"
+            "source_checked_at": "2026-12-24T09:47:07.144Z"
         },
         {
             "id": "iclr",
@@ -812,7 +826,7 @@
                     "label": "Reviews released",
                     "short_label": "Reviews",
                     "kind": "review",
-                    "deadline_at": "2026-11-05T23:59:00-12:00",
+                    "deadline_at": "2026-11-05T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "verified"
                 },
@@ -902,13 +916,14 @@
                     "label": "Author feedback window begins",
                     "short_label": "Rebuttal",
                     "kind": "review",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "1970-01-01T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "awaiting_cfp",
                     "source_parser": {
                         "match": "([A-Z][a-z]+\\s+\\d{1,2})-\\d{1,2},\\s*(\\d{4})\\s+Author feedback window",
                         "timezone": "AoE",
-                        "compose": "$1, $2"
+                        "compose": "$1, $2",
+                        "time": "00:00"
                     }
                 },
                 {
@@ -971,12 +986,13 @@
                     "label": "Reviews released / rebuttal begins",
                     "short_label": "Reviews",
                     "kind": "review",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "1970-01-01T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "awaiting_cfp",
                     "source_parser": {
                         "match": "rebuttal period begins\\s+(?:[A-Za-z]+,\\s*)?([A-Z][a-z]{2,8}\\s+\\d{1,2},\\s*\\d{4})",
-                        "timezone": "AoE"
+                        "timezone": "AoE",
+                        "time": "00:00"
                     }
                 },
                 {
@@ -1034,13 +1050,14 @@
                     "label": "Reviews released",
                     "short_label": "Reviews",
                     "kind": "review",
-                    "deadline_at": "2027-03-29T23:59:00-12:00",
+                    "deadline_at": "2027-03-29T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "verified",
                     "source_parser": {
                         "match": "([A-Z][a-z]+)\\s+(\\d{1,2})\\s*Reviews released",
                         "timezone": "AoE",
-                        "compose": "$1 $2, 2027"
+                        "compose": "$1 $2, 2027",
+                        "time": "00:00"
                     }
                 },
                 {
@@ -1081,13 +1098,13 @@
                 "machine-learning"
             ],
             "official_url": "https://www.auai.org/uai/",
-            "cfp_url": "https://www.auai.org/uai2026/important_dates",
-            "status": "awaiting_cfp",
+            "cfp_url": "https://www.auai.org/uai2027/important_dates",
+            "status": "verified",
             "event": {
-                "dates": "August 17-21, 2026",
-                "location": "Amsterdam, Netherlands",
-                "venue": "KIT Events",
-                "source_url": "https://www.auai.org/uai2026/",
+                "dates": "August 17-August 19, 2027",
+                "location": "Toronto, Canada",
+                "venue": "The Carlu",
+                "source_url": "https://www.auai.org/uai2027/",
                 "status": "official"
             },
             "milestones": [
@@ -1096,37 +1113,38 @@
                     "label": "Paper submission",
                     "short_label": "Paper",
                     "kind": "paper",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "2027-02-26T23:59:00-12:00",
                     "timezone_label": "AoE",
-                    "status": "awaiting_cfp",
+                    "status": "verified",
                     "source_parser": {
-                        "match": "Paper submission deadline[\\s\\S]{0,45}?([A-Z][a-z]+\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s*\\d{4})",
+                        "match": "submission\\s+deadline\\s+\\(incl\\.\\s+supp\\.\\s+material\\)\\s*[:|]?\\s*(?:[A-Z][a-z]+day,?\\s*)?([A-Z][a-z]+\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s+\\d{4})",
                         "timezone": "AoE"
                     }
                 },
                 {
                     "id": "reviews",
-                    "label": "Reviews released",
+                    "label": "Reviews released / rebuttal begins",
                     "short_label": "Reviews",
                     "kind": "review",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "2027-04-23T00:00:00-12:00",
                     "timezone_label": "AoE",
-                    "status": "awaiting_cfp",
+                    "status": "verified",
                     "source_parser": {
-                        "match": "Reviews released to Authors\\s*([A-Z][a-z]+\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s*\\d{4})",
-                        "timezone": "AoE"
+                        "match": "Reviews\\s+released\\s+to\\s+Authors\\s*[:|]?\\s*(?:[A-Z][a-z]+day,?\\s*)?([A-Z][a-z]+\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s+\\d{4})",
+                        "timezone": "AoE",
+                        "time": "00:00"
                     }
                 },
                 {
                     "id": "decision",
-                    "label": "Author notification",
+                    "label": "Final decisions",
                     "short_label": "Decision",
                     "kind": "decision",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "2027-06-01T23:59:00-12:00",
                     "timezone_label": "AoE",
-                    "status": "awaiting_cfp",
+                    "status": "verified",
                     "source_parser": {
-                        "match": "Author notification[\\s\\S]{0,20}?([A-Z][a-z]+\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s*\\d{4})",
+                        "match": "Author\\s+notification\\s*[:|]?\\s*(?:[A-Z][a-z]+day,?\\s*)?([A-Z][a-z]+\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s+\\d{4})",
                         "timezone": "AoE"
                     }
                 },
@@ -1135,16 +1153,17 @@
                     "label": "Camera-ready deadline",
                     "short_label": "Camera-ready",
                     "kind": "camera_ready",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "2027-07-08T23:59:00-12:00",
                     "timezone_label": "AoE",
-                    "status": "awaiting_cfp",
+                    "status": "verified",
                     "source_parser": {
-                        "match": "Camera-ready deadline[\\s\\S]{0,20}?([A-Z][a-z]+\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s*\\d{4})",
+                        "match": "Camera-ready\\s+deadline\\s*[:|]?\\s*(?:[A-Z][a-z]+day,?\\s*)?([A-Z][a-z]+\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s+\\d{4})",
                         "timezone": "AoE"
                     }
                 }
             ],
-            "source_evidence": "UAI"
+            "source_evidence": "2027",
+            "source_checked_at": "2026-12-24T09:11:43.126Z"
         },
         {
             "id": "acl",
@@ -1183,13 +1202,14 @@
                     "label": "Author response period begins",
                     "short_label": "Rebuttal",
                     "kind": "review",
-                    "deadline_at": "2027-02-14T23:59:00-12:00",
+                    "deadline_at": "2027-02-14T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "verified",
                     "source_parser": {
                         "timezone": "AoE",
                         "match": "Author response period\\s*([A-Z][a-z]+)\\s+(\\d{1,2})\\s*[-\\u2013]\\s*\\d{1,2},\\s*(\\d{4})",
-                        "compose": "$1 $2, $3"
+                        "compose": "$1 $2, $3",
+                        "time": "00:00"
                     }
                 },
                 {
@@ -1247,84 +1267,32 @@
                 "llm-nlp"
             ],
             "official_url": "https://2026.emnlp.org/",
-            "cfp_url": "https://2026.emnlp.org/",
-            "status": "awaiting_cfp",
+            "cfp_url": "https://2027.emnlp.org/",
+            "status": "verified",
             "event": {
-                "dates": "October 22-29, 2026",
-                "location": "Budapest, Hungary",
-                "venue": "Hungexpo",
-                "source_url": "https://2026.emnlp.org/venue/",
+                "dates": "November 2-7, 2027",
+                "location": "Riviera Maya, Mexico",
+                "venue": "Barceló Maya Riviera",
+                "source_url": "https://2027.emnlp.org/",
                 "status": "official"
             },
             "milestones": [
                 {
                     "id": "arr-submission",
-                    "label": "ARR submission",
+                    "label": "ARR submission deadline",
                     "short_label": "ARR submission",
                     "kind": "paper",
-                    "deadline_at": "2026-05-25T23:59:00-12:00",
+                    "deadline_at": "2027-04-05T23:59:00-12:00",
                     "timezone_label": "AoE",
                     "status": "verified",
                     "source_parser": {
-                        "url": "https://aclrollingreview.org/dates",
-                        "match": "\\bEMNLP\\s+2026\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4})\\s*[A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4}",
-                        "timezone": "AoE"
-                    }
-                },
-                {
-                    "id": "reviews",
-                    "label": "ARR meta-reviews released",
-                    "short_label": "Meta-review",
-                    "kind": "review",
-                    "deadline_at": "2026-07-30T00:00:00-12:00",
-                    "timezone_label": "AoE",
-                    "status": "verified",
-                    "source_parser": {
-                        "url": "https://aclrollingreview.org/dates",
-                        "match": "\\bMay\\s+2026\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s+[A-Z][a-z]+\\s+\\d{1,2}\\s*[-\\u2013]\\s*[A-Z][a-z]+\\s+\\d{1,2}\\*?\\s+([A-Z][a-z]+)\\s+(\\d{1,2})",
-                        "compose": "$1 $2, 2026",
-                        "timezone": "AoE",
-                        "time": "00:00"
-                    }
-                },
-                {
-                    "id": "decision",
-                    "label": "Notification of acceptance",
-                    "short_label": "Decision",
-                    "kind": "decision",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
-                    "timezone_label": "AoE",
-                    "status": "awaiting_cfp",
-                    "source_parser": {
-                        "match": "Notification of acceptance[^)]{0,40}\\)?\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4})",
-                        "timezone": "AoE"
-                    }
-                },
-                {
-                    "id": "rebuttal",
-                    "label": "Author response period begins",
-                    "short_label": "Rebuttal",
-                    "kind": "review",
-                    "deadline_at": "2026-07-08T23:59:00-12:00",
-                    "timezone_label": "AoE",
-                    "status": "awaiting_cfp"
-                },
-                {
-                    "id": "commitment",
-                    "label": "EMNLP commitment deadline",
-                    "short_label": "Commitment",
-                    "kind": "registration",
-                    "deadline_at": "2026-08-02T23:59:00-12:00",
-                    "timezone_label": "AoE",
-                    "status": "verified",
-                    "source_parser": {
-                        "url": "https://aclrollingreview.org/dates",
-                        "match": "\\bEMNLP\\s+2026\\s*[A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4}\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s*\\d{4})",
+                        "match": "submission\\s+deadline\\s+\\(long\\s+&\\s+short\\s+papers\\)\\s*[:|]?\\s*(?:[A-Z][a-z]+day,?\\s*)?([A-Z][a-z]+\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s+\\d{4})",
                         "timezone": "AoE"
                     }
                 }
             ],
-            "source_evidence": "EMNLP 2026"
+            "source_evidence": "2027",
+            "source_checked_at": "2026-12-24T09:17:08.856Z"
         },
         {
             "id": "naacl",
@@ -1365,7 +1333,7 @@
                     "label": "Author response period begins",
                     "short_label": "Rebuttal",
                     "kind": "review",
-                    "deadline_at": "2026-11-24T23:59:00-12:00",
+                    "deadline_at": "2026-11-24T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "awaiting_cfp"
                 },
@@ -1478,7 +1446,7 @@
                     "label": "Author response period begins",
                     "short_label": "Rebuttal",
                     "kind": "review",
-                    "deadline_at": "2026-09-14T23:59:00-12:00",
+                    "deadline_at": "2026-09-14T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "awaiting_cfp"
                 },
@@ -1535,7 +1503,7 @@
                     "label": "Author response period begins",
                     "short_label": "Rebuttal",
                     "kind": "review",
-                    "deadline_at": "2026-07-07T23:59:00-12:00",
+                    "deadline_at": "2026-07-07T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "closed"
                 },
@@ -1639,7 +1607,7 @@
                     "label": "Author response period begins",
                     "short_label": "Rebuttal",
                     "kind": "review",
-                    "deadline_at": "2026-11-24T23:59:00-12:00",
+                    "deadline_at": "2026-11-24T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "awaiting_cfp"
                 },
@@ -1684,13 +1652,13 @@
                 "llm-nlp"
             ],
             "official_url": "https://conll.org/",
-            "cfp_url": "https://conll.org/2026",
-            "status": "awaiting_cfp",
+            "cfp_url": "https://conll.org/2027",
+            "status": "verified",
             "event": {
-                "dates": "July 3-4, 2026",
-                "location": "San Diego, California, USA",
-                "venue": "San Diego",
-                "source_url": "https://conll.org/2026",
+                "dates": "August 18-19, 2027",
+                "location": "Kyoto, Japan",
+                "venue": "Co-located with ACL 2027",
+                "source_url": "https://conll.org/2027",
                 "status": "official"
             },
             "milestones": [
@@ -1699,29 +1667,43 @@
                     "label": "Paper submission",
                     "short_label": "Paper",
                     "kind": "paper",
-                    "deadline_at": "2026-02-19T23:59:00-12:00",
+                    "deadline_at": "2027-03-18T23:59:00-12:00",
                     "timezone_label": "AoE",
-                    "status": "closed"
+                    "status": "verified",
+                    "source_parser": {
+                        "match": "Submission\\s+deadline\\s+\\(archival\\s+and\\s+non-archival\\)\\s*[:|]?\\s*(?:[A-Z][a-z]+day,?\\s*)?([A-Z][a-z]+\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s+\\d{4})",
+                        "timezone": "AoE"
+                    }
                 },
                 {
-                    "id": "notification",
-                    "label": "Notification of acceptance",
-                    "short_label": "Notification",
-                    "kind": "notification",
-                    "deadline_at": "2026-04-21T23:59:00-12:00",
+                    "id": "decision",
+                    "label": "Final decisions",
+                    "short_label": "Decision",
+                    "kind": "decision",
+                    "deadline_at": "2027-05-20T23:59:00-12:00",
                     "timezone_label": "AoE",
-                    "status": "closed"
+                    "status": "verified",
+                    "source_parser": {
+                        "match": "of\\s+acceptance\\s*[:|]?\\s*(?:[A-Z][a-z]+day,?\\s*)?([A-Z][a-z]+\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s+\\d{4})",
+                        "timezone": "AoE"
+                    }
                 },
                 {
                     "id": "camera-ready",
-                    "label": "Camera-ready",
+                    "label": "Camera-ready deadline",
                     "short_label": "Camera-ready",
-                    "kind": "paper",
-                    "deadline_at": "2026-05-12T23:59:00-12:00",
+                    "kind": "camera_ready",
+                    "deadline_at": "2027-06-12T23:59:00-12:00",
                     "timezone_label": "AoE",
-                    "status": "closed"
+                    "status": "verified",
+                    "source_parser": {
+                        "match": "Camera-ready\\s+papers\\s+due\\s*[:|]?\\s*(?:[A-Z][a-z]+day,?\\s*)?([A-Z][a-z]+\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s+\\d{4})",
+                        "timezone": "AoE"
+                    }
                 }
-            ]
+            ],
+            "source_checked_at": "2026-12-24T09:11:44.619Z",
+            "source_evidence": "2027"
         },
         {
             "id": "icra",
@@ -1733,7 +1715,7 @@
             "official_url": "https://2027.ieee-icra.org/",
             "cfp_url": "https://2027.ieee-icra.org/announcements/call-for-technical-papers/",
             "status": "verified",
-            "source_checked_at": "2026-08-12T18:30:00+09:00",
+            "source_checked_at": "2026-12-24T09:31:55.593Z",
             "source_evidence": "Contributed paper submission deadline",
             "event": {
                 "dates": "May 24-28, 2027",
@@ -1748,11 +1730,11 @@
                     "label": "Contributed paper submission",
                     "short_label": "Paper",
                     "kind": "paper",
-                    "deadline_at": "2026-09-15T23:59:00-07:00",
-                    "timezone_label": "Pacific Time (PT)",
+                    "deadline_at": "2026-09-16T23:59:00-07:00",
+                    "timezone_label": "PT",
                     "status": "verified",
                     "source_parser": {
-                        "match": "([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})[\\s\\S]{0,80}11:59[\\s\\S]{0,80}Contributed paper submission deadline",
+                        "match": "([A-Z][a-z]+\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s+\\d{4})(?:(?!\\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\.?\\s+\\d{1,2}\\s*[-\\u2013]\\s*(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\.?\\s+(?:\\d{1,2}),?\\s+(?:\\d{4})|\\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\.?\\s+\\d{1,2}\\s*[-\\u2013]\\s*(?:\\d{1,2}),?\\s+(?:\\d{4})|\\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\s+(?:\\d{1,2})\\s+'(?:\\d{2})|\\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\.?\\s+(?:\\d{1,2})(?:st|nd|rd|th)?,?\\s+(?:\\d{4})|\\b(?:\\d{1,2})\\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\.?,?\\s+(?:\\d{4}))[\\s\\S]){0,200}?Contributed\\s+paper\\s+submission",
                         "timezone": "America/Los_Angeles"
                     }
                 },
@@ -2059,16 +2041,17 @@
                 },
                 {
                     "id": "rebuttal",
-                    "label": "Author rebuttal (period start)",
+                    "label": "Rebuttal begins",
                     "short_label": "Rebuttal",
                     "kind": "review",
-                    "deadline_at": "1970-01-01T23:59:00-12:00",
+                    "deadline_at": "1970-01-01T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "awaiting_cfp",
                     "source_parser": {
                         "match": "Author Rebuttal Period:\\s*([A-Z][a-z]+\\s+\\d{1,2})\\s*[-–]\\s*[A-Za-z]*\\s*\\d{1,2},\\s*(\\d{4})",
                         "timezone": "AoE",
-                        "compose": "$1, $2"
+                        "compose": "$1, $2",
+                        "time": "00:00"
                     }
                 },
                 {
@@ -2194,16 +2177,17 @@
                 },
                 {
                     "id": "rebuttal",
-                    "label": "Author rebuttal (period start)",
+                    "label": "Rebuttal begins",
                     "short_label": "Rebuttal",
                     "kind": "review",
-                    "deadline_at": "2026-11-20T23:59:00-12:00",
+                    "deadline_at": "2026-11-20T00:00:00-12:00",
                     "timezone_label": "AoE",
                     "status": "verified",
                     "source_parser": {
                         "match": "Main Track:.{0,120}?Rebuttal Period:\\s*(\\d{1,2})\\s*[-\\u2013]\\s*\\d{1,2}\\s+([A-Z][a-z]+\\s+\\d{4})",
                         "timezone": "AoE",
-                        "compose": "$1 $2"
+                        "compose": "$1 $2",
+                        "time": "00:00"
                     }
                 },
                 {

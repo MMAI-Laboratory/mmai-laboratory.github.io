@@ -241,18 +241,28 @@ const readDeadlineContent = async () => {
   }
 };
 
-const normalizePageText = (html) =>
+export const normalizePageText = (html) =>
   html
     .replace(/<script[\s\S]*?<\/script>/gi, " ")
     .replace(/<style[\s\S]*?<\/style>/gi, " ")
     .replace(/<[^>]+>/g, " ")
     .replace(/&nbsp;/gi, " ")
+    // Entities such as "&ndash;" would otherwise hide date ranges and break
+    // labels like "long & short papers".
+    .replace(/&(?:ndash|mdash|#821[12]);/gi, "\u2013")
+    .replace(/&amp;/gi, "&")
+    .replace(/&(?:thinsp|ensp|emsp);/gi, " ")
+    .replace(/&(?:#39|rsquo|#8217);/gi, "'")
     .replace(/\s+/g, " ")
     .trim();
 
 const getTimezoneOffset = (date, timezone) => {
   if (timezone === "AoE") {
     return "-12:00";
+  }
+
+  if (timezone === "GMT") {
+    return "+00:00";
   }
 
   if (timezone !== "America/Los_Angeles") {
@@ -287,7 +297,7 @@ const getTimezoneOffset = (date, timezone) => {
 
 // `time` is the local time of day the date refers to: deadlines close at
 // 23:59, while release dates (e.g. ARR meta-reviews) open at 00:00.
-const toDeadlineAt = (dateText, timezone, time = "23:59") => {
+export const toDeadlineAt = (dateText, timezone, time = "23:59") => {
   // Tolerate ordinal suffixes ("February 25th, 2026") alongside the plain
   // "Feb 25 '26" / "February 25, 2026" forms used by other venues.
   const cleaned = dateText.trim().replace(/(\d{1,2})(?:st|nd|rd|th)\b/i, "$1");
@@ -330,7 +340,7 @@ const toDeadlineAt = (dateText, timezone, time = "23:59") => {
 // `pageTexts` maps a page URL to its text. A milestone is read from its own
 // `source_parser.url` when it has one (e.g. ARR dates shared by several *ACL
 // venues), otherwise from the venue's CFP page.
-const extractMilestones = (venue, pageTexts) => {
+export const extractMilestones = (venue, pageTexts) => {
   const extracted = {};
   const errors = [];
 

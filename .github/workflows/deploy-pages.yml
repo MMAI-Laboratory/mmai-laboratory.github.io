@@ -4,9 +4,9 @@ on:
   push:
     branches: ["main"]
   schedule:
-    # Daily at 02:17 UTC (11:17 KST). Refreshes official CFP sources and
+    # Daily at 16:37 UTC (01:37 KST). Refreshes official CFP sources and
     # redeploys if any tracked deadline changed.
-    - cron: "17 2 * * *"
+    - cron: "37 16 * * *"
   workflow_dispatch:
 
 permissions:

@@ -1,4 +1,5 @@
 import DEADLINE_DATA from "../generated/deadlines.generated.json";
+import { COUNTRY_ALIASES, COUNTRY_CODES } from "./countryCodes";
 
 const FALLBACK_AREA_LABEL = "Other";
 
@@ -341,31 +342,6 @@ export const buildMonthGrid = (year, monthIndex) => {
   });
 };
 
-/* Country names as they appear at the end of a venue location string, mapped
-   to ISO 3166-1 alpha-2 codes. Locations are authored in content, so this is
-   a small closed set rather than a general geocoder. */
-const COUNTRY_CODES = {
-  australia: "AU",
-  brazil: "BR",
-  canada: "CA",
-  china: "CN",
-  france: "FR",
-  cyprus: "CY",
-  greece: "GR",
-  "hong kong": "HK",
-  hungary: "HU",
-  italy: "IT",
-  japan: "JP",
-  morocco: "MA",
-  netherlands: "NL",
-  "new zealand": "NZ",
-  vietnam: "VN",
-  "south korea": "KR",
-  sweden: "SE",
-  "united kingdom": "GB",
-  usa: "US",
-};
-
 const toFlagEmoji = (countryCode) =>
   String.fromCodePoint(
     ...[...countryCode].map((letter) => 0x1f1e6 + letter.charCodeAt(0) - 65),
@@ -385,8 +361,8 @@ export const getLocationSegments = (location) => {
     .map((segment) => segment.trim())
     .filter(Boolean)
     .map((segment) => {
-      const country = segment.split(",").pop().trim().toLowerCase();
-      const code = COUNTRY_CODES[country];
+      const name = segment.split(",").pop().trim().toLowerCase();
+      const code = COUNTRY_CODES[COUNTRY_ALIASES[name] ?? name];
 
       return {
         text: segment,

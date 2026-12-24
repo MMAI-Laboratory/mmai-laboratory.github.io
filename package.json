@@ -17,6 +17,7 @@
         "people:validate": "node scripts/content/people.mjs --validate-only",
         "deadlines:sync": "node scripts/content/deadlines.mjs",
         "deadlines:refresh": "node scripts/content/deadlines.mjs --refresh-sources",
+        "deadlines:discover": "node scripts/content/deadlines-discover.mjs",
         "deadlines:validate": "node scripts/content/deadlines.mjs --validate-only",
         "research:validate": "node scripts/content/research.mjs",
         "validate:content": "node scripts/content/validate.mjs",
