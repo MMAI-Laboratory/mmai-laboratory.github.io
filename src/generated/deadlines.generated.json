@@ -104,7 +104,7 @@
       ],
       "source_evidence": "CVPR 2027",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.410Z",
+        "checked_at": "2026-12-26T20:03:25.409Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "6d1b2c24e2bd9cd0",
@@ -163,6 +163,19 @@
           }
         },
         {
+          "id": "supplementary",
+          "label": "Supplementary material",
+          "short_label": "Supplementary",
+          "kind": "supplementary",
+          "deadline_at": "2027-03-18T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "match": "Supplementary\\s+Materials\\s+Deadline\\s*[:|]?\\s*(?:[A-Z][a-z]+day,?\\s*)?([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})",
+            "timezone": "AoE"
+          }
+        },
+        {
           "id": "reviews",
           "label": "Reviews released / rebuttal begins",
           "short_label": "Reviews",
@@ -204,18 +217,19 @@
         }
       ],
       "source_evidence": "Main Conference Paper Submission",
-      "source_checked_at": "2026-12-24T12:00:00+09:00",
+      "source_checked_at": "2026-12-26T20:03:11.358Z",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.441Z",
+        "checked_at": "2026-12-26T20:03:25.462Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "21524e17e1fbbb63",
+        "content_fingerprint": "38756f94a330582c",
         "extracted_milestones": {
           "registration": "2027-03-04T23:59:00-12:00",
           "paper": "2027-03-11T23:59:00-12:00",
           "reviews": "2027-05-05T00:00:00-12:00",
           "decision": "2027-06-09T23:59:00-12:00",
-          "camera-ready": "2027-07-09T23:59:00-12:00"
+          "camera-ready": "2027-07-09T23:59:00-12:00",
+          "supplementary": "2027-03-18T23:59:00-12:00"
         },
         "message": "Official source matched the configured evidence."
       }
@@ -303,10 +317,10 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.442Z",
+        "checked_at": "2026-12-26T20:03:25.464Z",
         "state": "awaiting_cfp",
         "http_status": 200,
-        "content_fingerprint": "b8fe01c5602718e2",
+        "content_fingerprint": "1ddeb55bb2ab6073",
         "extracted_milestones": {},
         "message": "No parser configured yet: the official CFP for the next round is not published."
       }
@@ -385,7 +399,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.443Z",
+        "checked_at": "2026-12-26T20:03:25.465Z",
         "state": "needs_review",
         "http_status": 200,
         "content_fingerprint": "06e1b21530ee0a07",
@@ -414,7 +428,7 @@
       "source_checked_at": "2026-12-24T09:47:01.833Z",
       "source_evidence": "2027",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.444Z",
+        "checked_at": "2026-12-26T20:03:25.466Z",
         "state": "awaiting_cfp",
         "http_status": 200,
         "content_fingerprint": "b05b5cf108451870",
@@ -522,10 +536,10 @@
       ],
       "source_evidence": "ACCV 2026",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.444Z",
+        "checked_at": "2026-12-26T20:03:25.467Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "1ddbd3207543936f",
+        "content_fingerprint": "76e686391bba25e3",
         "extracted_milestones": {
           "registration": "2026-07-03T23:59:00-12:00",
           "paper": "2026-07-05T23:59:00-12:00",
@@ -603,7 +617,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.445Z",
+        "checked_at": "2026-12-26T20:03:25.468Z",
         "state": "needs_review",
         "http_status": 200,
         "content_fingerprint": "9a4a7cabb61d8376",
@@ -685,7 +699,7 @@
       "source_evidence": "MICCAI",
       "source_checked_at": "2026-12-10T12:00:00+09:00",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.445Z",
+        "checked_at": "2026-12-26T20:03:25.469Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "1a41ddf930eb2693",
@@ -773,10 +787,10 @@
       ],
       "source_evidence": "NeurIPS 2026",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.445Z",
+        "checked_at": "2026-12-26T20:03:25.470Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "5a5ceec08783df25",
+        "content_fingerprint": "e62458bd7c1be796",
         "extracted_milestones": {
           "abstract": "2026-05-04T23:59:00-12:00",
           "paper": "2026-05-06T23:59:00-12:00",
@@ -874,7 +888,7 @@
       "source_evidence": "2027 Dates and Deadlines",
       "source_checked_at": "2026-12-24T09:47:07.144Z",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.446Z",
+        "checked_at": "2026-12-26T20:03:25.471Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "5a061caa8a0ab76f",
@@ -956,10 +970,10 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.446Z",
+        "checked_at": "2026-12-26T20:03:25.472Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "4799a7777f234a2e",
+        "content_fingerprint": "57817343e6527a38",
         "extracted_milestones": {
           "abstract": "2026-09-18T23:59:00-12:00",
           "paper": "2026-09-25T23:59:00-12:00"
@@ -1063,7 +1077,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.447Z",
+        "checked_at": "2026-12-26T20:03:25.473Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "61d5c28c9aa55038",
@@ -1150,10 +1164,10 @@
       ],
       "source_evidence": "AISTATS 2027",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.447Z",
+        "checked_at": "2026-12-26T20:03:25.473Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "8de0905dbd86ad8c",
+        "content_fingerprint": "3db629c33d9ad977",
         "extracted_milestones": {
           "abstract": "2026-09-29T23:59:00-12:00",
           "paper": "2026-10-06T23:59:00-12:00",
@@ -1242,7 +1256,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.448Z",
+        "checked_at": "2026-12-26T20:03:25.474Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "1d00f5d90a98b08d",
@@ -1330,7 +1344,7 @@
       "source_evidence": "2027",
       "source_checked_at": "2026-12-24T09:11:43.126Z",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.448Z",
+        "checked_at": "2026-12-26T20:03:25.475Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "bb350042ac5facbe",
@@ -1437,7 +1451,7 @@
       "source_evidence": "ARR submission deadline",
       "source_checked_at": "2026-12-10T12:00:00+09:00",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.448Z",
+        "checked_at": "2026-12-26T20:03:25.476Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "1bb23fb2c8fa2031",
@@ -1486,7 +1500,7 @@
       "source_evidence": "2027",
       "source_checked_at": "2026-12-24T09:17:08.856Z",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.449Z",
+        "checked_at": "2026-12-26T20:03:25.477Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "3c46c009629a54d7",
@@ -1584,7 +1598,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.449Z",
+        "checked_at": "2026-12-26T20:03:25.478Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "977b5b2f67a44ebb",
@@ -1681,7 +1695,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.449Z",
+        "checked_at": "2026-12-26T20:03:25.479Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "bb68cc45a5f93760",
@@ -1784,7 +1798,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.449Z",
+        "checked_at": "2026-12-26T20:03:25.479Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "cb0947fad812d10c",
@@ -1883,7 +1897,7 @@
       ],
       "source_evidence": "COLING 2027",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.450Z",
+        "checked_at": "2026-12-26T20:03:25.480Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "9b071a552b2ed9a1",
@@ -1957,7 +1971,7 @@
       "source_checked_at": "2026-12-24T09:11:44.619Z",
       "source_evidence": "2027",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.450Z",
+        "checked_at": "2026-12-26T20:03:25.482Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "51ecd4fc4185005e",
@@ -2013,7 +2027,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.450Z",
+        "checked_at": "2026-12-26T20:03:25.483Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "4c5993338085f617",
@@ -2057,7 +2071,7 @@
       ],
       "source_evidence": "IROS",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.450Z",
+        "checked_at": "2026-12-26T20:03:25.484Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "7f1d4c2855d63b83",
@@ -2166,7 +2180,7 @@
       ],
       "source_evidence": "2027",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.451Z",
+        "checked_at": "2026-12-26T20:03:25.484Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "62f22617517e8add",
@@ -2247,7 +2261,7 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.451Z",
+        "checked_at": "2026-12-26T20:03:25.485Z",
         "state": "awaiting_cfp",
         "http_status": 200,
         "content_fingerprint": "b29e7d2cb24c417f",
@@ -2302,10 +2316,10 @@
         }
       ],
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.451Z",
+        "checked_at": "2026-12-26T20:03:25.486Z",
         "state": "awaiting_cfp",
         "http_status": 200,
-        "content_fingerprint": "5293d1500ee77902",
+        "content_fingerprint": "3bed39165ce1db01",
         "extracted_milestones": {},
         "message": "No parser configured yet: the official CFP for the next round is not published."
       }
@@ -2385,7 +2399,7 @@
       ],
       "source_evidence": "KDD 2027",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.452Z",
+        "checked_at": "2026-12-26T20:03:25.486Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "3e504689b88f339d",
@@ -2458,7 +2472,7 @@
       ],
       "source_evidence": "PAKDD 2027",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.452Z",
+        "checked_at": "2026-12-26T20:03:25.487Z",
         "state": "matched",
         "http_status": 200,
         "content_fingerprint": "c209effe8c929263",
@@ -2560,10 +2574,10 @@
       "source_evidence": "Main Track: Abstract Deadline",
       "source_checked_at": "2026-12-10T12:00:00+09:00",
       "source_check": {
-        "checked_at": "2026-12-24T11:07:39.452Z",
+        "checked_at": "2026-12-26T20:03:25.488Z",
         "state": "matched",
         "http_status": 200,
-        "content_fingerprint": "e7ea81b47db94f0a",
+        "content_fingerprint": "647f57782443e939",
         "extracted_milestones": {
           "abstract": "2026-10-01T23:59:00-12:00",
           "paper": "2026-10-08T23:59:00-12:00",

@@ -187,10 +187,23 @@
                         "timezone": "AoE",
                         "match": "Camera-Ready Deadline\\s*([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})"
                     }
+                },
+                {
+                    "id": "supplementary",
+                    "label": "Supplementary material",
+                    "short_label": "Supplementary",
+                    "kind": "supplementary",
+                    "deadline_at": "2027-03-18T23:59:00-12:00",
+                    "timezone_label": "AoE",
+                    "status": "verified",
+                    "source_parser": {
+                        "match": "Supplementary\\s+Materials\\s+Deadline\\s*[:|]?\\s*(?:[A-Z][a-z]+day,?\\s*)?([A-Z][a-z]{2}\\s+\\d{1,2}\\s+'\\d{2})",
+                        "timezone": "AoE"
+                    }
                 }
             ],
             "source_evidence": "Main Conference Paper Submission",
-            "source_checked_at": "2026-12-24T12:00:00+09:00"
+            "source_checked_at": "2026-12-26T20:03:11.358Z"
         },
         {
             "id": "eccv",
